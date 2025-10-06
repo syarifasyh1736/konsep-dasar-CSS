@@ -1,0 +1,78 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #adecd1; /* warna background hijau muda */
+}
+
+#wrapper {
+  width: 100%;
+  margin: 20px auto;
+  text-align: center;
+}
+
+h3 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  color: #000;
+}
+
+/* Menu utama */
+#menu ul {
+  list-style: none;
+  background: #000;
+  display: inline-block;
+}
+
+#menu ul li {
+  float: left;
+  position: relative;
+}
+
+#menu ul li a {
+  display: block;
+  padding: 12px 20px;
+  color: #fff;
+  text-decoration: none;
+  background: #2a7c00; /* hijau tua */
+}
+
+#menu ul li a:hover {
+  background: #57cc00; /* hijau terang saat hover */
+}
+
+/* Submenu (dropdown) */
+#menu ul ul {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #333;
+  display: none;
+  min-width: 200px;
+}
+
+#menu ul ul li {
+  float: none;
+  border-bottom: 1px solid #444;
+}
+
+#menu ul ul li a {
+  background: #333;
+  color: #fff;
+  padding: 10px;
+  text-align: left;
+}
+
+#menu ul ul li a:hover {
+  background: #57cc00;
+}
+
+/* Tampilkan submenu saat hover */
+#menu ul li:hover > ul {
+  display: block;
+}

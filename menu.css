@@ -1,0 +1,46 @@
+#wrapper {
+  width: 600px;
+  margin: auto;
+}
+
+#menu ul {
+  font-family: arial, verdana;
+  font-family: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#menu ul li {
+  display: block;
+  position: relative;
+  float: left;
+}
+#menu li ul {
+  display: none;
+}
+
+#menu ul li a {
+  display: block;
+  text-decoration: none;
+  color: #fff;
+  padding: 5px 15px 5px 15px;
+  background: black;
+  white-space: nowrap;
+}
+#menu ul li a:hover {
+  background: grey;
+}
+#menu li:hover ul {
+  display: block;
+  position: absolute;
+}
+#menu li:hover li {
+  float: none;
+  font-size: 12px;
+}
+#menu li:hover a {
+  background: #3b3b3b;
+}
+#menu li:hover li a:hover {
+  background: grey;
+}
